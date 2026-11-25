@@ -6,14 +6,14 @@
 
 <details close>
 <summary>インポスター陣営</summary>
-TOH-Zeroで追加された役職<br>
+<b>TOH-Zeroで追加された役職</b><br>
 ・ [[ミミック]]<br>
 ・ [[フレンジー]]<br>
 ・ [[ハーフキラー]]<br>
 ・ [[ノーリミッター]]<br>
 
 
-TOHYの役職<br>
+<b>TOHYの役職</b><br>
 ・ [[カスタムインポスター]]<br>
 ・ [[イビルウォッチャー]]<br>
 ・ [[イビル猫又]]<br>
